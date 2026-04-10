@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사과게임 🍎 (Apple Game)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effect"></div>
+    <div class="app-container">
+        <header class="game-header">
+            <div class="title-container">
+                <h1>사과게임 <span class="emoji">🍎</span></h1>
+                <p class="subtitle">드래그해서 합이 <strong>10</strong>이 되도록 묶어보세요!</p>
+            </div>
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span class="stat-label">SCORE</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat-box timer-box">
+                    <span class="stat-label">TIME</span>
+                    <span class="stat-value" id="timer">120</span>
+                </div>
+                <button id="start-btn" class="btn primary-btn">게임 시작</button>
+            </div>
+        </header>
+
+        <main class="game-board-container">
+            <div class="game-board-wrapper">
+                <div id="game-board" class="game-board disabled"></div>
+                <!-- selection box for drawing drag rectangle visibly -->
+                <div id="selection-box" class="selection-box hidden"></div>
+            </div>
+        </main>
+        
+        <div id="game-over-modal" class="modal hidden">
+            <div class="modal-content glass-panel">
+                <div class="modal-icon">🏆</div>
+                <h2>Time's Up!</h2>
+                <p>당신의 소중한 사과 수확 점수</p>
+                <div class="final-score-display" id="final-score">0</div>
+                <div class="modal-buttons">
+                    <button id="restart-btn" class="btn primary-btn pulse">다시 도전하기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
